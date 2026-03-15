@@ -1,0 +1,33 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #fffaf0;
+}
+
+.top-bar {
+    background-color: #800000;
+    color: white;
+    padding: 5px 0;
+    font-size: 14px;
+}
+
+.navbar {
+    background-color: #FF9933;
+}
+
+/* .navbar-brand {
+    font-family: 'Playfair Display', serif;
+    font-weight: bold;
+} */
+.navbar-brand {
+    font-family: 'Playfair Display', serif;
+    font-weight: bold;
+    font-size: 32px;
+    text-transform: uppercase;
+    color: #800000 !important;
+}
+
+.footer {
+    background-color: #800000;
+    color: white;
+    padding: 30px 0;
+}
