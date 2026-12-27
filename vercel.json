@@ -1,14 +1,21 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "functions": {
-    "*.php": {
+    "api/index.php": {
       "runtime": "vercel-php@0.5.2"
     }
   },
-  "rewrites": [
+  "routes": [
     {
-      "source": "/",
-      "destination": "/index.php"
+      "src": "^/(.*\\.php)$",
+      "dest": "/api/index.php?page=$1"
+    },
+    {
+      "src": "^/$",
+      "dest": "/api/index.php?page=index.php"
+    },
+    {
+      "handle": "filesystem"
     }
   ]
 }
