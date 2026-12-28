@@ -24,7 +24,7 @@
             </p>
         </div>
         <div class="col-md-6">
-            <img src="assets/images/history-old.jpg" 
+            <img src="assets/images/kundaura-lake-temple.jpg" 
                  class="img-fluid rounded shadow" 
                  alt="Old Temple Image">
         </div>
@@ -97,13 +97,13 @@
 
         <div class="row">
             <div class="col-md-4 mb-3">
-                <img src="assets/images/history1.jpg" class="img-fluid rounded shadow" alt="">
+                <img src="assets/images/kundaura-mahadev-courtyard.jpg" class="img-fluid rounded shadow" alt="">
             </div>
             <div class="col-md-4 mb-3">
-                <img src="assets/images/history2.jpg" class="img-fluid rounded shadow" alt="">
+                <img src="assets/images/kundaura-temple-front.jpg" class="img-fluid rounded shadow" alt="">
             </div>
             <div class="col-md-4 mb-3">
-                <img src="assets/images/history3.jpg" class="img-fluid rounded shadow" alt="">
+                <img src="assets/images/kundaura-temple-sunset.jpg" class="img-fluid rounded shadow" alt="">
             </div>
         </div>
     </div>
