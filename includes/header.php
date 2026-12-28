@@ -63,4 +63,23 @@ $navigation = [
     </div>
 </nav>
 
+<nav class="mobile-bottom-nav" aria-label="Quick navigation">
+    <?php
+    $mobileNavigation = [
+        'index.php' => ['Home', 'M0 3h10v8H0z M2 1h6v2H2z'],
+        'history.php' => ['History', 'M2 2h6v8H2z M0 4h2 M8 4h2 M4 4h2 M4 6h2'],
+        'events.php' => ['Events', 'M1 2h8v8H1z M3 0v3 M7 0v3 M1 4h8'],
+        'gallery.php' => ['Gallery', 'M1 2h8v7H1z M2 8l2-2 1 1 2-3 2 4'],
+        'seva-booking.php' => ['Seva', 'M5 9s-4-2.4-4-5a2.2 2.2 0 0 1 4-1.2A2.2 2.2 0 0 1 9 4c0 2.6-4 5-4 5z'],
+    ];
+    foreach ($mobileNavigation as $href => [$label, $iconPath]):
+        $isCurrent = $currentPage === $href;
+    ?>
+        <a class="mobile-nav-button<?php echo $isCurrent ? ' active' : ''; ?>" href="<?php echo htmlspecialchars($href, ENT_QUOTES, 'UTF-8'); ?>"<?php echo $isCurrent ? ' aria-current="page"' : ''; ?>>
+            <span class="mobile-nav-icon" aria-hidden="true"><svg viewBox="0 0 10 12" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"><path d="<?php echo $iconPath; ?>"/></svg></span>
+            <span><?php echo htmlspecialchars($label, ENT_QUOTES, 'UTF-8'); ?></span>
+        </a>
+    <?php endforeach; ?>
+</nav>
+
 <main id="main-content" class="site-main">
