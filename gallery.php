@@ -22,29 +22,29 @@
 
         <!-- Festival Images -->
         <div class="col-md-4 mb-4 gallery-item festival">
-            <img src="assets/images/gallery1.jpg" class="img-fluid rounded shadow" alt="">
+            <img src="assets/images/kundaura-mahadev-courtyard.jpg" class="img-fluid rounded shadow" alt="Devotees at Kundaura Mahadev Temple">
         </div>
 
         <div class="col-md-4 mb-4 gallery-item festival">
-            <img src="assets/images/gallery2.jpg" class="img-fluid rounded shadow" alt="">
+            <img src="assets/images/kundaura-temple-festival.jpg" class="img-fluid rounded shadow" alt="">
         </div>
 
         <!-- Aarti Images -->
         <div class="col-md-4 mb-4 gallery-item aarti">
-            <img src="assets/images/gallery3.jpg" class="img-fluid rounded shadow" alt="">
+            <img src="assets/images/kundaura-night-aarti.jpg" class="img-fluid rounded shadow" alt="">
         </div>
 
         <div class="col-md-4 mb-4 gallery-item aarti">
-            <img src="assets/images/gallery4.jpg" class="img-fluid rounded shadow" alt="">
+            <img src="assets/images/devotees-at-kundaura.jpg" class="img-fluid rounded shadow" alt="">
         </div>
 
         <!-- Temple Images -->
         <div class="col-md-4 mb-4 gallery-item temple">
-            <img src="assets/images/gallery5.jpg" class="img-fluid rounded shadow" alt="">
+            <img src="assets/images/kundaura-temple-front.jpg" class="img-fluid rounded shadow" alt="">
         </div>
 
         <div class="col-md-4 mb-4 gallery-item temple">
-            <img src="assets/images/gallery6.jpg" class="img-fluid rounded shadow" alt="">
+            <img src="assets/images/kundaura-temple-sunset.jpg" class="img-fluid rounded shadow" alt="">
         </div>
 
     </div>
