@@ -12,7 +12,7 @@
 <section class="container py-5">
     <div class="row align-items-center">
         <div class="col-md-6">
-            <img src="assets/images/about-temple.jpg" class="img-fluid rounded shadow" alt="Temple Image">
+            <img src="assets/images/kundaura-temple-front.jpg" class="img-fluid rounded shadow" alt="Front view of Kundaura Mahadev Temple">
         </div>
         <div class="col-md-6">
             <h2>Temple Introduction</h2>
