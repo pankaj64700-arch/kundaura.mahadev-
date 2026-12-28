@@ -22,29 +22,29 @@
 
         <!-- Festival Images -->
         <div class="col-md-4 mb-4 gallery-item festival">
-            <img src="assets/images/kundaura-mahadev-courtyard.jpg" class="img-fluid rounded shadow" alt="Devotees at Kundaura Mahadev Temple">
+            <img src="assets/images/kundaura-mahadev-courtyard.jpg" class="img-fluid rounded shadow" alt="Temple beneath the trees at Kundaura">
         </div>
 
         <div class="col-md-4 mb-4 gallery-item festival">
-            <img src="assets/images/kundaura-temple-festival.jpg" class="img-fluid rounded shadow" alt="">
+            <img src="assets/images/kundaura-temple-festival.jpg" class="img-fluid rounded shadow" alt="Wide view of the temple grounds during a gathering">
         </div>
 
         <!-- Aarti Images -->
         <div class="col-md-4 mb-4 gallery-item aarti">
-            <img src="assets/images/kundaura-night-aarti.jpg" class="img-fluid rounded shadow" alt="">
+            <img src="assets/images/kundaura-night-aarti.jpg" class="img-fluid rounded shadow" alt="Temple lit at night">
         </div>
 
         <div class="col-md-4 mb-4 gallery-item aarti">
-            <img src="assets/images/devotees-at-kundaura.jpg" class="img-fluid rounded shadow" alt="">
+            <img src="assets/images/devotees-at-kundaura.jpg" class="img-fluid rounded shadow" alt="Devotees at Kundaura Mahadev Temple">
         </div>
 
         <!-- Temple Images -->
         <div class="col-md-4 mb-4 gallery-item temple">
-            <img src="assets/images/kundaura-temple-front.jpg" class="img-fluid rounded shadow" alt="">
+            <img src="assets/images/kundaura-temple-front.jpg" class="img-fluid rounded shadow" alt="Front view of Kundaura Mahadev Temple">
         </div>
 
         <div class="col-md-4 mb-4 gallery-item temple">
-            <img src="assets/images/kundaura-temple-sunset.jpg" class="img-fluid rounded shadow" alt="">
+            <img src="assets/images/kundaura-temple-sunset.jpg" class="img-fluid rounded shadow" alt="Temple beside the pond at sunset">
         </div>
 
     </div>
