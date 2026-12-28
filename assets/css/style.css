@@ -966,3 +966,93 @@ a:hover {
         width: 42%;
     }
 }
+/* Compact Android-style bottom navigation on phones. */
+.mobile-bottom-nav {
+    display: none;
+}
+
+@media (max-width: 767.98px) {
+    body.temple-site {
+        padding-bottom: calc(4.65rem + env(safe-area-inset-bottom));
+    }
+
+    .temple-navbar {
+        position: relative !important;
+        min-height: 4.35rem;
+    }
+
+    .temple-navbar .container {
+        justify-content: center;
+    }
+
+    .temple-brand {
+        margin: 0;
+    }
+
+    .temple-toggler,
+    .temple-navbar .navbar-collapse {
+        display: none !important;
+    }
+
+    .mobile-bottom-nav {
+        position: fixed;
+        z-index: 1030;
+        right: 0;
+        bottom: 0;
+        left: 0;
+        display: grid;
+        grid-template-columns: repeat(5, minmax(0, 1fr));
+        gap: .2rem;
+        padding: .45rem .35rem calc(.45rem + env(safe-area-inset-bottom));
+        background: linear-gradient(180deg, rgba(255,250,240,.97), #eee2ca);
+        border-top: 1px solid rgba(150,111,51,.38);
+        box-shadow: 0 -7px 22px rgba(48,39,23,.16), inset 0 1px rgba(255,255,255,.9);
+        backdrop-filter: blur(14px);
+    }
+
+    .mobile-nav-button {
+        display: grid;
+        min-width: 0;
+        min-height: 3.35rem;
+        align-content: center;
+        justify-items: center;
+        gap: .13rem;
+        padding: .25rem .1rem;
+        color: #6d6b5e;
+        font-size: .62rem;
+        font-weight: 700;
+        line-height: 1.15;
+        text-decoration: none;
+        border-radius: .8rem;
+        transition: color .18s ease, background .18s ease, transform .18s ease;
+        -webkit-tap-highlight-color: transparent;
+    }
+
+    .mobile-nav-button:hover,
+    .mobile-nav-button:focus-visible {
+        color: var(--forest-deep);
+        background: rgba(201,151,74,.13);
+    }
+
+    .mobile-nav-button:active {
+        transform: scale(.96);
+    }
+
+    .mobile-nav-button.active {
+        color: #573a17;
+        background: linear-gradient(145deg, #f5dea2, #e1bd6b);
+        box-shadow: inset 1px 1px rgba(255,255,255,.8), inset -1px -2px rgba(130,87,28,.16), 0 2px 5px rgba(66,48,22,.12);
+    }
+
+    .mobile-nav-icon {
+        display: grid;
+        width: 1.3rem;
+        height: 1.3rem;
+        place-items: center;
+    }
+
+    .mobile-nav-icon svg {
+        width: 1.12rem;
+        height: 1.12rem;
+    }
+}
