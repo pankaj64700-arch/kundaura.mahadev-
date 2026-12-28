@@ -17,7 +17,7 @@
         <!-- Event 1 -->
         <div class="col-md-4 mb-4">
             <div class="card shadow-sm h-100">
-                <img src="assets/images/event1.jpg" class="card-img-top" alt="Event">
+                <img src="assets/images/kundaura-temple-festival.jpg" class="card-img-top" alt="Event">
                 <div class="card-body">
                     <h5 class="card-title">Maha Aarti</h5>
                     <p class="card-text">
@@ -32,7 +32,7 @@
         <!-- Event 2 -->
         <div class="col-md-4 mb-4">
             <div class="card shadow-sm h-100">
-                <img src="assets/images/event2.jpg" class="card-img-top" alt="Event">
+                <img src="assets/images/devotees-at-kundaura.jpg" class="card-img-top" alt="Event">
                 <div class="card-body">
                     <h5 class="card-title">Navratri Festival</h5>
                     <p class="card-text">
@@ -47,7 +47,7 @@
         <!-- Event 3 -->
         <div class="col-md-4 mb-4">
             <div class="card shadow-sm h-100">
-                <img src="assets/images/event3.jpg" class="card-img-top" alt="Event">
+                <img src="assets/images/kundaura-night-aarti.jpg" class="card-img-top" alt="Event">
                 <div class="card-body">
                     <h5 class="card-title">Annual Bhajan Sandhya</h5>
                     <p class="card-text">
