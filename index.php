@@ -9,13 +9,7 @@
 
     <div class="carousel-inner">
         <div class="carousel-item active">
-            <div class="hero-slide scene-welcome">
-                <div class="hero-art" aria-hidden="true">
-                    <span class="temple-spire"></span>
-                    <span class="temple-dome"></span>
-                    <span class="temple-opening"></span>
-                    <span class="temple-base"></span>
-                </div>
+            <div class="hero-slide scene-welcome" style="background-image: url('assets/images/kundaura-temple-front.jpg');">
                 <div class="hero-copy">
                     <span class="hero-eyebrow">Welcome to the Mandir</span>
                     <h1>Kundaura Mahadev</h1>
@@ -26,13 +20,7 @@
         </div>
 
         <div class="carousel-item">
-            <div class="hero-slide scene-festival">
-                <div class="hero-art" aria-hidden="true">
-                    <span class="temple-spire"></span>
-                    <span class="temple-dome"></span>
-                    <span class="temple-opening"></span>
-                    <span class="temple-base"></span>
-                </div>
+            <div class="hero-slide scene-festival" style="background-image: url('assets/images/kundaura-temple-festival.jpg');">
                 <div class="hero-copy">
                     <span class="hero-eyebrow">Gather in devotion</span>
                     <h1>Traditions shared together</h1>
@@ -43,13 +31,7 @@
         </div>
 
         <div class="carousel-item">
-            <div class="hero-slide scene-heritage">
-                <div class="hero-art" aria-hidden="true">
-                    <span class="temple-spire"></span>
-                    <span class="temple-dome"></span>
-                    <span class="temple-opening"></span>
-                    <span class="temple-base"></span>
-                </div>
+            <div class="hero-slide scene-heritage" style="background-image: url('assets/images/kundaura-temple-sunset.jpg');">
                 <div class="hero-copy">
                     <span class="hero-eyebrow">A living heritage</span>
                     <h1>Rooted in faith</h1>
